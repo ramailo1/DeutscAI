@@ -1,17 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DeutscAI - Master German Offline</title>
     <style>
         :root {
-            --primary: #FFCC00; /* German Gold */
-            --secondary: #DD0000; /* German Red */
-            --dark: #121212; /* German Black-ish */
+            --primary: #FFCC00;
+            /* German Gold */
+            --secondary: #DD0000;
+            /* German Red */
+            --dark: #121212;
+            /* German Black-ish */
             --light: #F5F5F7;
             --text: #333;
         }
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
@@ -20,34 +25,40 @@
             color: var(--text);
             line-height: 1.6;
         }
+
         header {
             background: var(--dark);
             color: white;
             padding: 1rem 0;
         }
+
         .container {
             width: 90%;
             max-width: 1000px;
             margin: auto;
             padding: 20px;
         }
+
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
+
         .logo {
             font-size: 1.5rem;
             font-weight: bold;
             color: var(--primary);
             text-decoration: none;
         }
+
         .nav-links a {
             color: white;
             text-decoration: none;
             margin-left: 20px;
             font-weight: 500;
         }
+
         .hero {
             text-align: center;
             padding: 80px 20px;
@@ -55,15 +66,18 @@
             color: white;
             border-bottom: 5px solid var(--primary);
         }
+
         .hero h1 {
             font-size: 3rem;
             margin-bottom: 10px;
         }
+
         .hero p {
             font-size: 1.25rem;
             color: #ccc;
             margin-bottom: 30px;
         }
+
         .btn {
             display: inline-block;
             background: var(--primary);
@@ -74,31 +88,37 @@
             font-weight: bold;
             transition: transform 0.2s;
         }
+
         .btn:hover {
             transform: scale(1.05);
             background: #e6b800;
         }
+
         .features {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 30px;
             margin-top: 50px;
         }
+
         .feature-card {
             background: white;
             padding: 30px;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             transition: transform 0.3s;
         }
+
         .feature-card:hover {
             transform: translateY(-5px);
         }
+
         .feature-icon {
             font-size: 2rem;
             margin-bottom: 15px;
             color: var(--secondary);
         }
+
         footer {
             background: var(--dark);
             color: #777;
@@ -106,59 +126,68 @@
             padding: 40px 0;
             margin-top: 80px;
         }
+
         footer a {
             color: var(--primary);
             text-decoration: none;
         }
     </style>
 </head>
+
 <body>
 
-<header>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">DeutscAI 🇩🇪</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="support.html">Support</a>
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Master German. Offline.</h1>
+        <p>The privacy-focused, AI-ready assessment tool for A1 to C2 learners.</p>
+        <a href="#" class="btn">Download on Google Play</a>
+    </div>
+
     <div class="container">
-        <nav>
-            <a href="#" class="logo">DeutscAI 🇩🇪</a>
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="support.html">Support</a>
-                <a href="privacy.html">Privacy</a>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Offline & Secure</h3>
+                <p>Your data stays on your device. We use industry-standard encryption to keep your assessment history
+                    private.</p>
             </div>
-        </nav>
-    </div>
-</header>
-
-<div class="hero">
-    <h1>Master German. Offline.</h1>
-    <p>The privacy-focused, AI-ready assessment tool for A1 to C2 learners.</p>
-    <a href="#" class="btn">Download on Google Play</a>
-</div>
-
-<div class="container">
-    <div class="features">
-        <div class="feature-card">
-            <div class="feature-icon">🔒</div>
-            <h3>Offline & Secure</h3>
-            <p>Your data stays on your device. We use industry-standard encryption to keep your assessment history private.</p>
-        </div>
-        <div class="feature-card">
-            <div class="feature-icon">🎓</div>
-            <h3>CEFR Aligned</h3>
-            <p>From absolute beginner (A1) to near-native (C2). Get accurate estimates of your proficiency level.</p>
-        </div>
-        <div class="feature-card">
-            <div class="feature-icon">🤖</div>
-            <h3>AI Ready</h3>
-            <p>Bring your own API key (OpenAI/Gemini) for unlimited conversational practice without subscriptions.</p>
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>CEFR Aligned</h3>
+                <p>From absolute beginner (A1) to near-native (C2). Get accurate estimates of your proficiency level.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>AI Ready</h3>
+                <p>Bring your own API key (OpenAI/Gemini) for unlimited conversational practice without subscriptions.
+                </p>
+            </div>
         </div>
     </div>
-</div>
 
-<footer>
-    <div class="container">
-        <p>&copy; 2025 DeutscAI. All rights reserved.</p>
-        <p>Built with Flutter & Brains.</p>
-    </div>
-</footer>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DeutscAI. All rights reserved.</p>
+            <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a> | <a
+                    href="support.html">Support</a></p>
+            <p>Built with Flutter & Brains.</p>
+        </div>
+    </footer>
 
 </body>
+
 </html>
